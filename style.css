@@ -26,3 +26,10 @@ ul {
   display: flex;
   gap: 1rem;
 }
+
+main {
+  padding: 2rem;
+  font-family: "Arial", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
