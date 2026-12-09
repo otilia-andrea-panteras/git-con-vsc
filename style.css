@@ -59,6 +59,11 @@ p {
   margin-top: 2rem;
 }
 
+.contact-image {
+  max-width: 650px;
+  margin-right: 1rem;
+}
+
 .links {
   display: flex;
   justify-content: center;
