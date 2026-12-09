@@ -64,6 +64,17 @@ p {
   margin-right: 1rem;
 }
 
+.about {
+  display: flex;
+  align-items: start;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+.about-image {
+  max-width: 250px;
+  margin-right: 1rem;
+}
+
 .links {
   display: flex;
   justify-content: center;
