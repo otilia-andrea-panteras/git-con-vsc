@@ -51,7 +51,6 @@ p {
 }
 
 .redes {
-  height: 200px;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
@@ -60,7 +59,7 @@ p {
 }
 
 .contact-image {
-  max-width: 650px;
+  max-width: 600px;
   margin-right: 1rem;
 }
 
